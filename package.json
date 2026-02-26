@@ -1,0 +1,21 @@
+{
+  "name": "simpmusic-api",
+  "version": "1.0.0",
+  "description": "Node.js InnerTube client for YouTube Music",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test.js",
+    "start": "node test.js"
+  },
+  "keywords": [
+    "youtube",
+    "music",
+    "innertube",
+    "api"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.3.1"
+  }
+}
